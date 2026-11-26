@@ -29,4 +29,4 @@ Seeking an entry-level opportunity in AWS & DevOps where I can apply my technica
 
 ---
 
-*Continuous Learning | Hands-on Practice | Project Development* 🚀
+*Continuous Learning | Hands-on Practice | Project Development* 
