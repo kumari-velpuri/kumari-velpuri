@@ -1,4 +1,4 @@
-# Hi, I'm Kumari Velpuri 👋
+# Hi, I'm Kumari Velpuri 
 
 ### MCA Graduate | AWS & DevOps Fresher
 
